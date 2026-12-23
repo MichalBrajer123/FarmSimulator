@@ -1,16 +1,16 @@
-# Swoja Ziemia (Your Own Land)
+# Farm Simulator
 
-A farm simulator played entirely by ear, made for blind and visually impaired players. Windows, NVDA, 3D audio, recorded voices.
+A farming game played entirely by ear, made for blind and visually impaired players. Windows, NVDA, 3D audio, recorded voices.
 
 **Full English version:** every text, all the characters, the menu narrator and the navigator speak English. The game asks for the language the first time you start it. Polish is included too, and you can switch at any time in the settings.
 
 ## Download
 
-**[Download the latest version](https://github.com/MichalBrajer123/SwojaZiemia/releases/latest)**
+**[Download the latest version](https://github.com/MichalBrajer123/FarmSimulator/releases/latest)**
 
 1. Download the `.zip` file from the release page.
 2. Unpack the whole package into one folder. Don't run the game from inside the zip.
-3. Run `SwojaZiemia.exe` and choose your language with the arrow keys and Enter.
+3. Run `FarmSimulator.exe` and choose your language with the arrow keys and Enter.
 
 Requirements: 64-bit Windows 10 or 11, about 1.5 GB of free space, and headphones, because you find your way by the direction of sounds. The NVDA screen reader is recommended: recorded voices read the menus, navigation and conversations, and NVDA reads the other messages.
 
@@ -61,7 +61,7 @@ The check runs once at each start and sends nothing about you or your computer. 
 
 ## Your saved game
 
-Saves are kept in the `zapis` folder next to `SwojaZiemia.exe`. Updates from inside the game keep it. If you install a new version by hand, copy that folder into it.
+Saves are kept in the `zapis` folder next to `FarmSimulator.exe`. Updates from inside the game keep it. If you install a new version by hand, copy that folder into it.
 
 ## Licence
 

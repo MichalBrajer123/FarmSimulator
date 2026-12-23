@@ -1,4 +1,4 @@
-﻿SWOJA ZIEMIA – credits and licences
+﻿FARM SIMULATOR – credits and licences
 
 Steering a tractor along the furrow by ear, the sound beacon and the hoofbeats: from the game Puerto Bravo, version 1.8.4, Copyright (c) 2026 Héctor J. Benítez Corredera (hxebolax), MIT licence.
 Screen reader connection: the nvdaControllerClient.dll library, NV Access, GNU LGPL 2.1 licence (https://github.com/nvaccess/nvda).
