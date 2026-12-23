@@ -1,0 +1,15 @@
+SWOJA ZIEMIA (YOUR OWN LAND) - LICENSE (freeware, closed source)
+
+Copyright (c) 2026 MichalBrajer123. All rights reserved.
+
+1. You may download, install and play the game free of charge, for private use.
+2. You may share the link to the official page. You may pass on the package only complete, unmodified and free of charge.
+3. You may not:
+   - modify the game or its files,
+   - decompile, disassemble or otherwise reverse engineer the game,
+   - sell the game or use it commercially,
+   - present it as your own work.
+4. The game is provided "as is", without warranty of any kind. The author is not liable for any damage resulting from its use.
+
+Components made by others keep their own licences, listed in CREDITS.txt. Point 3 does not limit the rights those licences give you to those components.
+The Phonon voice model is licensed for non-commercial use only (CC BY-NC 4.0), so the game must remain free of charge.

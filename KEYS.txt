@@ -1,0 +1,113 @@
+﻿SWOJA ZIEMIA (YOUR OWN LAND) – keys and how to play
+
+The game asks for a language the first time you start it. You can change it later in the settings.
+
+On foot: up and down arrows – walk, left and right – turn, Control with an arrow – turn 45 degrees, A – run
+Enter – use whatever is within reach
+E – get into a machine or get out
+J – what needs doing, H – Staszek's hint during the guided tour and in the tutorial
+The tutorial is in the main menu: 25 short lessons on a separate farm, in any order. Escape in a lesson: repeat, skip the step or leave. Your saved game stays unchanged
+P – phone: contracts from the neighbours, hired help, development (bank, land, building), shop, grain buyer, vet, livestock dealer, mechanic, buying and selling machines, neighbour, weather
+When someone calls: P – answer, Escape – reject. The machine stops for the call, then G resumes work. Missed calls and calling back are in the phone
+Businesses and shops are open from seven in the morning to six in the evening, on Saturdays until two, and closed on Sundays. During the harvest the grain buyer works every day until nine in the evening. The bank is open Monday to Friday, eight to four. Neighbours answer from seven in the morning to nine in the evening, the vet at any hour, at a higher price at night
+A phone call to a business is a conversation: choose the matter first, then the goods
+Goods sold by phone are collected by a truck, and that is when you get the money. Machines and animals are delivered too
+At start the game checks GitHub for a new version and asks if you want to update. Your saved game stays as it is. You can turn the check off in the settings.
+In a vehicle you hear a recorded navigator. Its volume and speed are in the settings, Control silences it
+Page Down and Page Up – next and previous object, with Control – category. Inside a building the scanner reads only what is in it, outside only what is outside
+Sound beacon: once you pick a job under J, a signal comes from the direction of the path to your target. It speeds up as you get close, and a second, clear tone means the target is straight ahead, so walk forward. Delete turns it on or off
+Home – turn towards the path to your target and switch on the beacon, Shift Home – walk or drive there by yourself, Alt Home – move there instantly
+T – time, C – time and weather, K – account and what you are carrying, M – supplies, L – where am I, X – what is in front of me, Tab – repeat
+Machine: R – engine, up arrow – throttle, down – brake and reverse, left and right – steering wheel, space – stop
+Machine: Q – hitch or unhitch an implement, Enter – load, refuel or unload where you are standing
+Machine: Y – steering mode: field guidance, automatic or manual driving
+Machine: N – navigation to the selected target: you drive, and the guide says "right", "straight ahead", "in 20 metres, left". X – repeats the route and the distance to the target. How much the guide says is in the settings. Shift Home – the machine drives itself
+Machine: G – drive into the field and work, press again to pause
+Field guidance: you hear the rustle of soil on the side where the furrow is, so steer towards it. At the headland Enter turns around. Up and down arrows change the speed
+Manual driving: V – lower or raise the implement, digits 1 to 9 – cruise control, 0 turns it off, Shift with T – hold the current speed. Signal on the left – left arrow, on the right – right arrow, a quiet knock – on line
+Machine: X – distance from the furrow and to the headland, K – state of the machine
+Bends: the faster you go, the wider the arc. Slow down before a bend. With a full trailer the machine sets off more slowly and takes longer to brake
+Fuel: drive the machine up to the tank, Enter. If you run out in the field, buy a canister from Halina, fill it at the tank and carry it to the machine. You can take the canister into the cab. The chainsaw is also refuelled at the tank
+Oil and bigger repairs: drive up to the workshop, turn off the engine, Enter. Implements can also be serviced in the yard. In the field you can only change the belt
+Scanner, Stores category: silo, fuel tank, hay, straw, feed, ramp, milk cooler, silage, manure and slurry
+Mud: when the machine gets stuck, V raises the implement, then alternate the up and down arrows. Staszek can help too, P
+Pressure washer in the yard: drive the machine up, stop, Enter. Up arrow – water, left and right – next side of the machine, Enter finishes
+Milk: at the milk cooler in the cowshed, Enter – fill a bucket or keep some milk for yourself. Marek from the dairy comes at seven and stands by the tanker for a while
+Butter, the churn in the house: alternate the up and down arrows, Enter takes the butter out
+Cheese, the kettle in the house: hold the up arrow until the signal, Enter – rennet, then alternate left and right, slowly. Space – temperature
+The shops are along the road. Outside the gate Halina's shop is to the right. To the left, in order: the market, Wacek with the animals, the sawmill, the grain buyer and Bożena's machinery yard. Buying on the spot is five percent cheaper, the phone orders with delivery
+Shopkeepers and neighbours see you from a few metres away: they come up, greet you, chat and say goodbye. Enter – shopping, with "Chat" at the end of the list
+Where to buy what: phone P, "Where to buy and sell things", Enter guides you there. The scanner has a "Shops and the grain buyer" category
+Bożena's yard: choose in the menu between collecting the machine yourself and delivery. The machine you bought stands in the yard, get in and drive it home
+Market: park the trailer at the ramp by the barn, Enter, pack your products for the market. Drive up to the market and press Enter. A handcart will take small amounts. Open from seven in the morning to three in the afternoon, except Sundays
+Stall: left and right – goods, Enter – hand over, down arrow – I don't have that, Space – repeat the request, Escape – finish. You can sell the rest wholesale
+Flour, the quern in the barn: right arrow, about twice a second. A steady knock – good, fast squeaks – too fast
+Oil, the press in the barn: hold the up arrow until you hear a steady knock, let go for a moment at the warning
+Bread and cake, the pastry board in the house: alternate left and right, then listen to the crust and press Enter at the signal
+Yarn, the spinning wheel in the house: up arrow together with the knock of the wheel
+Planks, the saw in the timber yard: hold the up arrow, let go when a knot cracks and wait for the signal
+In each of these jobs Space tells you how much is done and Escape puts the work away
+Processing hall, farm shop, solar panels and biogas plant: phone, Development, Building. Then walk up and press Enter. The phone tells you their state under production and electricity
+Repair: the right arrow tightens the bolt, after the click press Enter and go to the next bolt
+Machine: S – lights, in the dark you drive slowly without them. B – horn
+Towing: drive an empty tractor or loader up to a machine standing still, press Enter, take it in tow. It also pulls machines out of mud. Enter after stopping unhooks the rope
+Buildings: Enter at the door goes in and out. In the house there is a bed, a table with bills, a pantry, a radio, a butter churn, a cheese kettle, a pastry board and a spinning wheel
+Worker: Z in the cab by a field hands the work over, Z next to the machine takes it back, Z anywhere else is the list. You never have to hire anyone
+With a car, a truck or a trailer outside Halina's shop you take your shopping straight away. Unload at the ramp by the barn
+Bales: the round baler leaves damp bales without wrap, wrap them with the bale wrapper within a day. The loader puts bales on a trailer standing by the field and scoops manure out of the buildings
+Trailer: Q hitches it, Enter at the silo loads, Enter on the weighbridge at the grain buyer sells
+Pasture: Enter at the barn gate leads the herd out, it follows you with its bells ringing. Enter at the pasture gate lets it in
+Calving: when the cow groans, down arrow. Shearing: Halina sells the clippers, down arrow, wait until the clippers go quiet, then the next strip
+Orchard: the fruit rustles on the left, on the right or straight ahead, the left, right or up arrow picks it. Pruning: the down arrow cuts a dry branch, the one with a dull crack
+Crops: every plant has its own seeder and harvest method, the shop and the field description tell you which. You take a soil sample on foot, Enter in the field
+Maize silage: forage harvester, silage clamp, Enter and packing with the up and down arrows, then get out and cover it with sheeting
+Forest: the up arrow presses the chainsaw in, let go when the engine drops low. When the trunk creaks, down arrow. Cut branches with the arrow pointing towards them, logs with the up arrow on the high tone of the measure
+Neighbours: requests and replies are in the phone, P
+Horse: mount with Enter in the stable, up arrow – trot, with A – gallop, E – dismount
+Carriage, wagon and sleigh: the coach house next to the stable, Enter, harness the horse. Up arrow – set off and go faster, down – slower and stop, left and right – reins, space – whoa. When the horse neighs, calm it with space. Enter at a stop – guests get on or off, on the way – a story about the area. E – get down from the driver's seat
+Booked rides: phone, carriages, advert. People call for weddings, trips, birthdays and sleigh rides. Guests pay more for a steady ride without galloping or sharp turns
+Riding lessons: the paddock behind the stable, put up the sign and people will come. Up and down arrows – the horse's pace, left and right – correct the rider when the saddle creaks on that side, space – how much is left
+Mucking out: Enter at the pitchfork in the building. Flies buzz where it is dirty, the left, right or up arrow scoops it up. Take the wheelbarrow to the manure heap, then bring straw for bedding
+Village: outside the gate to the right. Enter by the houses – chat, give a gift, ask for help. Neighbours also drop in on you and wait on the bench
+Festivals on the village square, on the second day of the month from noon to eight in the evening: a sleigh ride in February, a fair in June, the harvest festival in September, a Christmas market in December. You can practise the contests every day
+Hay: mower, a day of drying, rake, baler. Hay does not dry at night. Enter in the field loads bales when you drive up with a trailer. Unload at the ramp by the barn
+Control – silence the narrator and the speaking character, F5 – save, Escape – pause, F1 – keys
+
+CONVERSATIONS
+Walk up to a neighbour or a shopkeeper, Enter, Chat. When that person has something new, you will hear: there is a new topic.
+When they finish speaking, a list of answers opens: up and down arrows, Enter chooses.
+Enter while they are speaking moves on. Escape or walking away ends the conversation.
+Promises made in conversations are on the list of jobs under J. Each person has at most one new topic a day.
+
+WORKERS
+Hiring is an option, not a duty. You can do everything yourself.
+Z in the cab by a field: the worker takes over the machine at once and works. Shift Z – a choice: field, haulage, collecting grain or driving somewhere.
+Z next to a worker's machine: they finish, and the machine is yours. You pay for the time worked.
+Z on foot, away from machines: the list of people, who is working, where they are and how much is left. The same list is in the phone under hired help. You choose the job and the game picks a free person. You can also choose a particular person there.
+Taking a machine back: on the list choose to go there and switch on the beacon. The worker stops and waits, press E next to the machine.
+At the end of the list you decide whether workers buy fuel, seed, fertiliser and parts themselves.
+Workers are available at any time. In the settings you can turn on working hours: seven in the morning to three in the afternoon, with overtime and days off.
+
+FIELDS AND CONTRACTS
+Control and Page Down change the scanner category. When you hear "Fields", choose a field with Page Down or Page Up. Shift Home leads to the target.
+By your own field press Enter. Taking a soil sample gives you the acidity straight away. Sending a sample to the station costs 40 zlotys. When the result arrives, you can listen to it again by that field.
+When two of your own fields lie side by side, you can order the boundary strip between them to be ploughed. Both fields must be empty.
+When two implements stand next to each other, choose the one you need in the scanner. Drive up with Shift Home, stop and press Q.
+Haulage contracts are in the phone under P. At the pick-up point press Enter and choose to load. The beacon shows the delivery point, where Enter lets you unload.
+
+LARGE-SCALE LIVESTOCK
+P opens the phone. Choose Development, then Building. Zenek reads out the price, the benefit and the time needed. You can choose level two, and once it is finished, level three. You can still reach your animals during the work. The knocking comes from the building where the crew is working.
+From Wacek's livestock trade you can buy Holstein-Friesian and Jersey dairy cows and Limousine beef cattle. Press Enter by an animal and look at it to hear the breed, and with beef cattle also the weight. You can collect an animal with your own trailer and let it out in the yard by the buildings.
+The feed mixer is sold by the machinery dealer. Hitch it with Q and drive to the ramp by the barn. Enter there mixes the feed. Every 100 kg needs 40 kg of hay, 50 kg of silage and 10 kg of feed. Drive to the yard by the buildings, where Enter gives the mix to the cows or tips it into the feed kitchen, if you have built one.
+You order the feed kitchen with its robot and the milking parlour from Zenek separately. When they are finished, go into the building and the scanner shows the robot's panel. The robots use electricity, the bill comes every month. Enter checks the state and turns the robot on or off. In the feed kitchen you can also prepare a portion by hand.
+
+THE GREENHOUSE IN WINTER
+When it is below five degrees outside, the greenhouse stove has to be lit. In the timber yard press Enter and take an armful of firewood, carry it to the pump in the greenhouse and put it in the stove. A kilogram of firewood lasts an hour. Without a fire the plants do not grow, and in frost they freeze. A worker hired for the garden can also light the stove.
+
+THINGS YOU WAIT FOR
+Loans and land: the next working day. The land becomes yours at the notary's at ten in the morning.
+Greenhouse repair: two days. Drip irrigation from Zenek: the next day. A machine for the hall: one day. Mating the herd: the result comes the next day.
+Carriage, front loader and header: a few hours. A beehive from Ignacy: three hours, from April to September.
+Equipment borrowed for a contract, a horse and carriage from Ola, and a neighbour coming for goods: about an hour.
+Seedlings for the orchard and the greenhouse: order them by the bed or in the orchard, delivered in two hours.
+Guests ride in the carriage from eight in the morning to eight in the evening.
