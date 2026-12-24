@@ -1,6 +1,6 @@
-# Farm Simulator
+# Farm Simulator: a free audio game for blind and visually impaired players
 
-A farming game played entirely by ear, made for blind and visually impaired players. Windows, NVDA, 3D audio, recorded voices.
+Farm Simulator is a free accessible farming game for Windows that you play entirely by ear. It works with the NVDA screen reader and has 3D audio, recorded voices and full keyboard control. You need no sight and no mouse.
 
 **Full English version:** every text, all the characters, the menu narrator and the navigator speak English. The game asks for the language the first time you start it. Polish is included too, and you can switch at any time in the settings.
 
@@ -16,19 +16,36 @@ Requirements: 64-bit Windows 10 or 11, about 1.5 GB of free space, and headphone
 
 Windows may show a blue SmartScreen warning, because the game is not digitally signed.
 
-## What you do in the game
+## What you can do in the game
 
-- **Fields.** Plough, sow, fertilise, spray and harvest. Drive by ear along the furrow, use field guidance, or let the machine drive itself.
-- **Animals.** Milk the cows, feed, muck out, take the herd to pasture, help with calving, shear the sheep.
-- **Machines.** Tractors, a combine harvester, trailers and implements, with repairs, refuelling, mud and towing.
-- **Crafts.** Butter, cheese, bread, flour, oil, yarn and planks, each made with its own sounds and keys.
-- **Forest, orchard, greenhouse and beehives.**
-- **People.** Neighbours call, visit, ask for favours and hand out jobs. You answer them in conversations.
-- **Trade.** Shops, a grain buyer with a weighbridge, a market stall, a bank, leasing and land.
-- **Horses.** Riding, carriage rides for guests and riding lessons.
-- **Seasons, weather and village festivals.**
+- Work the fields: plough, sow, fertilise, spray and harvest around 20 different crops
+- Drive machines: tractors, a combine harvester, a loader, a car and a truck, with trailers and implements
+- Refuel, wash, repair and tow machines, and get them out of the mud
+- Keep cows, pigs, sheep, goats, horses, hens and bees
+- Milk, feed, clean up, take the herd to pasture, shear sheep and help with births
+- Make hay, bales and silage
+- Make butter, cheese, bread, cake, flour, oil, yarn and planks
+- Fell trees in the forest and cut them into logs
+- Run an orchard and a greenhouse
+- Ride horses, take guests on carriage trips and give riding lessons
+- Sell to a grain buyer with a weighbridge, at your own market stall and by phone
+- Shop in the village, and buy and sell machines and animals
+- Take out loans, buy land and put up new buildings, such as a biogas plant
+- Apply for subsidies and grants, pay taxes and bills
+- Take on jobs for your neighbours
+- Talk to the villagers, answer their calls, help them and make friends
+- Take part in village festivals and contests
 
 You can do everything yourself. Hiring workers is always optional.
+
+## Accessibility
+
+- Every menu and message is spoken, by recorded voices, by NVDA or by the Windows voice
+- 3D audio tells you where things are
+- An object scanner lists what is around you, with distance and direction
+- A sound beacon leads you to your target
+- A spoken navigator guides you in vehicles, and you can steer along the furrow by ear
+- Everything is done with the keyboard
 
 ## Getting started
 
