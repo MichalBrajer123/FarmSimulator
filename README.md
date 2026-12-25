@@ -30,7 +30,12 @@ Windows may show a blue SmartScreen warning, because the game is not digitally s
 - Ride horses, take guests on carriage trips and give riding lessons
 - Sell to a grain buyer with a weighbridge, at your own market stall and by phone
 - Shop in the village, and buy and sell machines and animals
-- Take out loans, buy land and put up new buildings, such as a biogas plant
+- Take out loans, buy or lease land and put up new buildings, such as a biogas plant
+- Build with your own hands: mix concrete, level walls, hammer and drive screws by ear
+- Extend your farm buildings and your house
+- Sell grain by the railway wagon
+- Go fishing and look for hidden keepsakes
+- Help the village build a playground, a pier and more
 - Apply for subsidies and grants, pay taxes and bills
 - Take on jobs for your neighbours
 - Talk to the villagers, answer their calls, help them and make friends
@@ -49,7 +54,7 @@ You can do everything yourself. Hiring workers is always optional.
 
 ## Getting started
 
-Open **Tutorial** in the main menu: 25 short lessons on a separate farm, in any order. They never touch your saved game.
+Open **Tutorial** in the main menu: 27 short lessons on a separate farm, in any order. They never touch your saved game.
 
 The most important keys:
 
@@ -72,7 +77,7 @@ Use the **Issues** tab. Write what you were doing, what happened and what you ex
 
 ## Updates
 
-When a new version comes out, the game tells you in the main menu and asks if you want to update. If you agree, it downloads only the files that changed from this GitHub page, closes and starts again by itself. Your saved game stays as it is.
+When a new version comes out, the game tells you in the main menu and asks if you want to update. You can read what's new before you decide, and later in the main menu under "What's new". If you agree, it downloads only the files that changed from this GitHub page, closes and starts again by itself. Your saved game stays as it is.
 
 The check runs once at each start and sends nothing about you or your computer. You can turn it off in the settings: "Checking for new versions at start".
 
