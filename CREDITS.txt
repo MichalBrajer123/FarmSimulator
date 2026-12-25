@@ -6,6 +6,7 @@ Pig, sheep, goat and horse voices and the bell: our own synthesis.
 Spatial audio: Steam Audio, Valve, Apache 2.0 licence. Polish character voices: OmniVoice. Polish menu narrator (Karolina) and navigator (Paweł): Phonon 40M, Gradium (https://huggingface.co/gradium/phonon-40m-pl), model under the CC BY-NC 4.0 licence (non-commercial use only), recordings trimmed and levelled. English voices of the characters, the narrator and the navigator: Phonon 40M multilingual, Gradium (https://huggingface.co/gradium/phonon-40m-multilingual), model under the CC BY-NC 4.0 licence, voices from the catalogue https://huggingface.co/gradium/phonon-voices under the Apache 2.0 licence, recordings trimmed and levelled. Music: ACE-Step 1.5, MIT licence.
 
 Recordings from Freesound.org, CC0 1.0 licence (public domain):
+  Old Heavy Parchment.wav, Dredile: https://freesound.org/people/Dredile/sounds/112579/
   Wooden door open-close: https://freesound.org/people/Ryding/sounds/125958/
   Gate Latch, mhtaylor67: https://freesound.org/people/mhtaylor67/sounds/126041/
   Forest, the tree are creaking and cracking in the patagonian wind (Argentina), felix.blume: https://freesound.org/people/felix.blume/sounds/134095/
@@ -23,6 +24,7 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   recording by Phil25: https://freesound.org/people/Phil25/sounds/208103/
   recording by Phil25: https://freesound.org/people/Phil25/sounds/208104/
   small clock in room: https://freesound.org/people/Yuval/sounds/211192/
+  The Big Squeak (3) Wooden Crate, Fantozzi: https://freesound.org/people/Fantozzi/sounds/214871/
   peridactyloptrix: https://freesound.org/people/peridactyloptrix/sounds/218163/
   20149317_horse-being-brushed-while-shes-eating_ore-e-refineries_cool1_48000-16bit-mono_xxx_e-1-a_hevoslinja_aud.wav, ldezem: https://freesound.org/people/ldezem/sounds/223358/
   6polnic: https://freesound.org/people/6polnic/sounds/231438/
@@ -31,6 +33,7 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   jcdecha: https://freesound.org/people/jcdecha/sounds/235453/
   the_very_Real_Horst: https://freesound.org/people/the_very_Real_Horst/sounds/240151/
   recording by fbtz: https://freesound.org/people/fbtz/sounds/241005/
+  Children in Playground.wav, acollier123: https://freesound.org/people/acollier123/sounds/242920/
   Bees in hive (beehive), tom_woysky: https://freesound.org/people/tom_woysky/sounds/243011/
   old phone ringtone Poland.wav: https://freesound.org/people/blukotek/sounds/245445/
   recording by sbda: https://freesound.org/people/sbda/sounds/246171/
@@ -38,8 +41,10 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   tractor-engine-start.wav: https://freesound.org/people/radwoc/sounds/256808/
   tractor-lift.wav: https://freesound.org/people/radwoc/sounds/256809/
   recording by beskhu: https://freesound.org/people/beskhu/sounds/273911/
+  wind turbine, eguaus: https://freesound.org/people/eguaus/sounds/321719/
   moxobna: https://freesound.org/people/moxobna/sounds/32260/
   recording by gladkiy: https://freesound.org/people/gladkiy/sounds/332383/
+  tea_poured_in_cup_vers3_record20151218235204.mp3, growlerr: https://freesound.org/people/growlerr/sounds/333050/
   recording by ivolipa: https://freesound.org/people/ivolipa/sounds/342414/
   epson receipt printer7: https://freesound.org/people/azumarill/sounds/345057/
   pcwvdmark: https://freesound.org/people/pcwvdmark/sounds/345846/
@@ -75,10 +80,12 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   MB trac 1400 turbo running idle: https://freesound.org/people/jmagiera/sounds/440508/
   water_running_pipe_loop.wav: https://freesound.org/people/eardeer/sounds/443868/
   Kitchen sink turning on.wav, MootMcnoodles: https://freesound.org/people/MootMcnoodles/sounds/444395/
+  Fire crackling in fireplace, NomadApe: https://freesound.org/people/NomadApe/sounds/444920/
   derjuli: https://freesound.org/people/derjuli/sounds/448133/
   truck pickup door open close: https://freesound.org/people/kyles/sounds/450225/
   log wood branch drop in snow various and pick up.wav, kyles: https://freesound.org/people/kyles/sounds/452114/
   branch breaking forest twig snap crunch.wav, kyles: https://freesound.org/people/kyles/sounds/452570/
+  Pan frying fish, bolkmar: https://freesound.org/people/bolkmar/sounds/472882/
   Horse harness_1(metal, cling, jingle).WAV, o_ciz: https://freesound.org/people/o_ciz/sounds/475481/
   Vintage cash register.m4a: https://freesound.org/people/Tompalompa/sounds/475915/
   craigsmith: https://freesound.org/people/craigsmith/sounds/481666/
@@ -138,6 +145,7 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   recording by greatsoundstube: https://freesound.org/people/greatsoundstube/sounds/628846/
   SteveTheMurg: https://freesound.org/people/SteveTheMurg/sounds/633999/
   forest light wind through bare trees winter GREAT FOR FALL: https://freesound.org/people/kyles/sounds/637566/
+  Freight train slow creaky and stop, kyles: https://freesound.org/people/kyles/sounds/637569/
   motor water pump steady.flac: https://freesound.org/people/kyles/sounds/637715/
   tractor idle engine motor close1.flac: https://freesound.org/people/kyles/sounds/637883/
   tractor start drive throaty slow speed stop shut off drag: https://freesound.org/people/kyles/sounds/637893/
@@ -155,11 +163,14 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   S07-20 car stuck in mud; medium distance engine revs; wheels spin.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/675266/
   S21-20 Blizzard wind cold.wav: https://freesound.org/people/craigsmith/sounds/675701/
   wooden log drop, ventousawins: https://freesound.org/people/ventousawins/sounds/681416/
+  SFX Electric ACtuator Under Load 1.mp3, mpuffenbarger: https://freesound.org/people/mpuffenbarger/sounds/683806/
   220802_011 Radawka field Night Crickets Owl Dogs Frogs.wav: https://freesound.org/people/MaciekKubera/sounds/687446/
   apple falling.wav, bruno.auzet: https://freesound.org/people/bruno.auzet/sounds/706431/
   Shovel in dirt (calm).wav: https://freesound.org/people/LiezelDippenaar/sounds/707536/
+  gentle river flow, Garuda1982: https://freesound.org/people/Garuda1982/sounds/707576/
   tires_snow_ice_slow.wav, dunebuggy: https://freesound.org/people/dunebuggy/sounds/71099/
   Horse eating-drinking: https://freesound.org/people/KatieCunningham2025/sounds/714831/
+  Paper Bag Crinkle, vhschool2019: https://freesound.org/people/vhschool2019/sounds/716928/
   meadow with oriole: https://freesound.org/people/bruno.auzet/sounds/718405/
   Tractor engine working: https://freesound.org/people/bruno.auzet/sounds/718409/
   Sheep Grazing: https://freesound.org/people/Sacha.Julien/sounds/725357/
@@ -168,24 +179,31 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Tractor - Lamborghini: https://freesound.org/people/Vrymaa/sounds/737779/
   Large Refrigerator compressor hum 1, FOSSarts: https://freesound.org/people/FOSSarts/sounds/740110/
   Rook Kravi Hora: https://freesound.org/people/genghisattenborough/sounds/744595/
+  Squeaky swing, holstebroe: https://freesound.org/people/holstebroe/sounds/747524/
   Squeeky metal Runners: https://freesound.org/people/ge.orge/sounds/752450/
   large indoor fan on low: https://freesound.org/people/FOSSarts/sounds/761929/
   SFX-Dry Grass,Hay,Movement: https://freesound.org/people/soundandmelodies/sounds/776155/
   qubodup: https://freesound.org/people/qubodup/sounds/783118/
+  Tarpaulin - Mouvements, Vrymaa: https://freesound.org/people/Vrymaa/sounds/785112/
   Pruning shears Opening and closing Multi-take, Sadiquecat: https://freesound.org/people/Sadiquecat/sounds/789033/
   Fsu2001: https://freesound.org/people/Fsu2001/sounds/795558/
   Sheeps and goats inside a barn: https://freesound.org/people/fran_marenco/sounds/796195/
   HenKonen: https://freesound.org/people/HenKonen/sounds/797669/
+  Shower on off, dannyah: https://freesound.org/people/dannyah/sounds/798245/
   Stump Grinder, wrinkledsack: https://freesound.org/people/wrinkledsack/sounds/811822/
   Nightingale: https://freesound.org/people/maucigo/sounds/816644/
   Tractor with trailer: https://freesound.org/people/Rahora/sounds/822396/
   Hydraulic Truck Brakes: https://freesound.org/people/Filmscore/sounds/823069/
+  Bovines - Cattle; Loud Bellow from Hereford Bull, TheKingOfGeeks360: https://freesound.org/people/TheKingOfGeeks360/sounds/827111/
+  Cargo Train 2, Julian_Eftei: https://freesound.org/people/Julian_Eftei/sounds/831430/
   common birds in spring britany countryside 1: https://freesound.org/people/bruno.auzet/sounds/838023/
+  Building Demolition, LakiFo: https://freesound.org/people/LakiFo/sounds/844274/
   Wind rustling leaves through tree Cardiff: https://freesound.org/people/gsparrysound/sounds/848978/
   CARS OVER PLATE1: https://freesound.org/people/Nordliecht/sounds/850194/
   CARS OVER PLATE2: https://freesound.org/people/Nordliecht/sounds/850195/
   QUAD ride: https://freesound.org/people/monosfera/sounds/851632/
   Spraying Noise: https://freesound.org/people/Seth_Makes_Sounds/sounds/852533/
+  Casting Fishing Rod, el_boss: https://freesound.org/people/el_boss/sounds/853287/
   Compressed Air Pressure Release Valve Loop (Synthetic): https://freesound.org/people/kkenny101/sounds/861613/
   Metal Faucet squeak, hkesslerAtstevens: https://freesound.org/people/hkesslerAtstevens/sounds/876087/
   Kitchen Room Tone, richwise: https://freesound.org/people/richwise/sounds/881436/
@@ -226,18 +244,27 @@ Recordings from BigSoundBank.com, Joseph Sardin, CC0 1.0 licence:
   Nail and Hammer #1, Joseph Sardin: https://bigsoundbank.com/sound-0005.html
   Forest, Joseph Sardin: https://bigsoundbank.com/sound-0100.html
   Tractor #1, Joseph Sardin: https://bigsoundbank.com/sound-0132.html
+  Train horn #1, Joseph Sardin: https://bigsoundbank.com/sound-0277.html
   Horse steps on concrete, Joseph Sardin: https://bigsoundbank.com/sound-0496.html
   Car interior 80 km/h, Joseph Sardin: https://bigsoundbank.com/sound-0505.html
   Horse Trotting, Joseph Sardin: https://bigsoundbank.com/sound-0610.html
   Many flies, Joseph Sardin: https://bigsoundbank.com/sound-0822.html
+  Level crossing bell, Joseph Sardin: https://bigsoundbank.com/sound-0899.html
   Tractor and baler, Joseph Sardin: https://bigsoundbank.com/sound-0949.html
   Telescopic handler, Joseph Sardin: https://bigsoundbank.com/sound-0984.html
+  Level Crossing Warning, Joseph Sardin: https://bigsoundbank.com/sound-1064.html
   Car on a road, Joseph Sardin: https://bigsoundbank.com/sound-1286.html
+  Fishing reel fast, Joseph Sardin: https://bigsoundbank.com/sound-1435.html
+  Fishing reel slow, Joseph Sardin: https://bigsoundbank.com/sound-1437.html
+  Splash big #1, Joseph Sardin: https://bigsoundbank.com/sound-1519.html
+  Splash small #1, Joseph Sardin: https://bigsoundbank.com/sound-1529.html
   Barn lock, unlocking, Joseph Sardin: https://bigsoundbank.com/sound-1539.html
   Barn lock, locking, Joseph Sardin: https://bigsoundbank.com/sound-1540.html
   Tractor and rollers, Joseph Sardin: https://bigsoundbank.com/sound-1552.html
   Horse trotting, tall grass, Joseph Sardin: https://bigsoundbank.com/sound-1852.html
   Horse Walking on a Path, Joseph Sardin: https://bigsoundbank.com/sound-1854.html
+  Train horn #2, Joseph Sardin: https://bigsoundbank.com/sound-2846.html
+  Train horn #3, Joseph Sardin: https://bigsoundbank.com/sound-2847.html
   Cows in a stable, Joseph Sardin: https://bigsoundbank.com/sound-3221.html
 
 Recordings from Freesound.org under the Creative Commons Attribution licence (CC BY), https://creativecommons.org/licenses/by/4.0/ (or 3.0, as noted by the recording). The recordings have been trimmed and filtered:
