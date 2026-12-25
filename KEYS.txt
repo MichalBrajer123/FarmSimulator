@@ -6,13 +6,13 @@ On foot: up and down arrows – walk, left and right – turn, Control with an a
 Enter – use whatever is within reach
 E – get into a machine or get out
 J – what needs doing, H – Staszek's hint during the guided tour and in the tutorial
-The tutorial is in the main menu: 25 short lessons on a separate farm, in any order. Escape in a lesson: repeat, skip the step or leave. Your saved game stays unchanged
+The tutorial is in the main menu: 27 short lessons on a separate farm, in any order. Escape in a lesson: repeat, skip the step or leave. Your saved game stays unchanged
 P – phone: contracts from the neighbours, hired help, development (bank, land, building), shop, grain buyer, vet, livestock dealer, mechanic, buying and selling machines, neighbour, weather
 When someone calls: P – answer, Escape – reject. The machine stops for the call, then G resumes work. Missed calls and calling back are in the phone
 Businesses and shops are open from seven in the morning to six in the evening, on Saturdays until two, and closed on Sundays. During the harvest the grain buyer works every day until nine in the evening. The bank is open Monday to Friday, eight to four. Neighbours answer from seven in the morning to nine in the evening, the vet at any hour, at a higher price at night
 A phone call to a business is a conversation: choose the matter first, then the goods
 Goods sold by phone are collected by a truck, and that is when you get the money. Machines and animals are delivered too
-At start the game checks GitHub for a new version and asks if you want to update. Your saved game stays as it is. You can turn the check off in the settings.
+At start the game checks GitHub for a new version and asks if you want to update. Before installing you can choose "What's new in this update", and after it the list of changes opens by itself. It is always in the main menu too: "What's new". Your saved game stays as it is. You can turn the check off in the settings.
 In a vehicle you hear a recorded navigator. Its volume and speed are in the settings, Control silences it
 Page Down and Page Up – next and previous object, with Control – category. Inside a building the scanner reads only what is in it, outside only what is outside
 Sound beacon: once you pick a job under J, a signal comes from the direction of the path to your target. It speeds up as you get close, and a second, clear tone means the target is straight ahead, so walk forward. Delete turns it on or off
@@ -103,6 +103,42 @@ You order the feed kitchen with its robot and the milking parlour from Zenek sep
 
 THE GREENHOUSE IN WINTER
 When it is below five degrees outside, the greenhouse stove has to be lit. In the timber yard press Enter and take an armful of firewood, carry it to the pump in the greenhouse and put it in the stove. A kilogram of firewood lasts an hour. Without a fire the plants do not grow, and in frost they freeze. A worker hired for the garden can also light the stove.
+
+BUILDING WITH YOUR OWN HANDS
+Phone, Development, Building. Choose a building, then: turnkey or with your own hands. The cheapest one to start with is the tool shed. The shed, the machinery shelter, the grain dryer and the fruit and vegetable store can stand where Zenek suggests or in a place you choose: stand where the door should be, facing the building, Enter checks the place, and pegs in the corners show the outline. Escape gives up.
+You buy materials at Zenek's builders' yard, by the road, out of the gate to the right. Take them by trailer and unload them at the building site, or order delivery. You load your own planks at the ramp by the barn.
+Enter at the building site starts the work. Space tells you what comes next, Escape puts the tools down. One job takes three hours.
+Foundation: up arrow is a shovel of gravel, down arrow a shovel of cement. Three of gravel, one of cement, the same again, and Enter pours the concrete. The concrete then sets for a day.
+Walls: a lower tone on the left or a higher tone on the right tells you which side is too high. Tap the arrow on that side, and when the tone is in the middle, press Enter.
+Roof: four quiet ticks, and on the fifth, high one, up arrow.
+Finishing: first order the doors and wiring. Then hold the up arrow and let go after the click.
+You can hand any stage to Zenek's crew. No concrete is poured in frost, nobody goes up on the roof in rain, and there is no building in the dark.
+You extend the buildings you already have the same way: in Building choose Extending the buildings. The work goes on inside, the animals stay, and you unload the materials from the trailer in front of the door.
+Building also has House: a new kitchen, a bathroom, a living room with a fireplace, an attic room and a porch. In the new kitchen bread, butter and cheese take less time. After a bath people are happier to talk. You feed the fireplace with your own firewood and once a week you invite a neighbour for tea. A worker on a contract can live in the attic.
+The orchard fence keeps out the deer, which nibble young trees in winter and eat the fruit in summer. You then enter the orchard through the gate.
+
+MAKING THE FARM BIGGER
+Phone, Development, Land. There are now eighteen fields and meadows to buy or rent, some of them far to the north, beyond the tracks. The fallows are the cheapest, but they are overgrown and full of stones: mow them, pick the stones and plough.
+Building plots are in the same menu and in Building. You can buy the plot behind the grain buyer or the one by the tracks, and you can also carve a plot out of your own field, on the road side. The surveyor needs three days and the field must be empty. A plot without a building can be given back to the field.
+The plots can take a second pigsty, a second sheepfold, a beef barn for bullocks and a second machine shed. You choose the place on foot. A small wind turbine gives power at night and in winter too.
+Demolishing a building is in Building too. Zenek's crew needs a day, and you get a fifth of the price for the materials. Animals and machines have to be moved out first.
+
+THE RAILWAY AND CROSSINGS
+Past the fields, in the north, run the railway tracks, and the field roads have three crossings. The bell starts a dozen or so seconds before the train. Driving and walking to a target stop by themselves, and when you steer without help, stop before the tracks. The train will brake for you, but there is a fine for entering a closed crossing.
+Once the railway ramp is repaired you can order a wagon there. It holds twenty-five tonnes of a single grain and waits three days free of charge. Drive up with grain in the trailer, Enter tips it in. The port pays one fifth more than the grain buyer, after two working days.
+
+VILLAGE PROJECTS
+Danuta, the village head, runs them: talk to her or call her, phone, Village projects. You can choose the ramp repair, paving the field roads, the jetty, the playground and the fire station repair, one project at a time.
+Buy the materials at Zenek's builders' yard and bring them in a trailer, or pay for delivery. The neighbours add something and do some work every day. You can help with your own hands, just like on your own building site. At the end the council pays back half of the costs.
+
+FISHING
+You buy the rod at Halina's and the yearly permit at the fishing spot by the river, past the village. Enter casts. Quiet splashes are nibbles, so wait. After a loud splash press Enter at once, then hold the up arrow. When the tone gets high, let go, or the line will snap. Space tells you how far away the fish is, Escape reels the line in.
+Fish that are too small or protected go back into the water. You may take three home a day. A fish keeps for three days in the fridge. Fry it at home at the kitchen table or give it to someone in the village; you may not sell it.
+
+KEEPSAKES, STATISTICS AND SAVES
+Twenty old keepsakes lie around the area. When you walk, you hear a soft chime in the grass, more frequent as you get closer. Enter picks it up. Genowefa collects them for the memory room and gives rewards for five, ten, fifteen and twenty.
+Farm statistics are in the pause menu, under Escape.
+You can run three farms. A new farm asks where to save it. In the main menu Load another save shows them all, each with its earlier save too.
 
 THINGS YOU WAIT FOR
 Loans and land: the next working day. The land becomes yours at the notary's at ten in the morning.
