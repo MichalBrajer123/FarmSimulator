@@ -5,24 +5,32 @@ The game asks for a language the first time you start it. You can change it late
 On foot: up and down arrows – walk, left and right – turn, Control with an arrow – turn 45 degrees, A – run
 Enter – use whatever is within reach
 E – get into a machine or get out
-J – what needs doing, H – Staszek's hint during the guided tour and in the tutorial
-The tutorial is in the main menu: 27 short lessons on a separate farm, in any order. Escape in a lesson: repeat, skip the step or leave. Your saved game stays unchanged
+J – what needs doing: animals first, then fields, machines, supplies and paperwork; Enter guides you there or makes the call straight away, H – Staszek's hint during the guided tour and in the tutorial
+The tutorial is in the main menu: 14 short lessons on what really takes practice, on a separate farm, in any order. Escape in a lesson: repeat, skip the step or leave. Your saved game stays unchanged
 P – phone: contracts from the neighbours, hired help, development (bank, land, building), shop, grain buyer, vet, livestock dealer, mechanic, buying and selling machines, neighbour, weather
 When someone calls: P – answer, Escape – reject. The machine stops for the call, then G resumes work. Missed calls and calling back are in the phone
 Businesses and shops are open from seven in the morning to six in the evening, on Saturdays until two, and closed on Sundays. During the harvest the grain buyer works every day until nine in the evening. The bank is open Monday to Friday, eight to four. Neighbours answer from seven in the morning to nine in the evening, the vet at any hour, at a higher price at night
 A phone call to a business is a conversation: choose the matter first, then the goods
 Goods sold by phone are collected by a truck, and that is when you get the money. Machines and animals are delivered too
+The game downloads the recorded voices by itself the first time you start it, only for the language you choose. You can play in the meantime and the screen reader reads everything. The main menu tells you how much is done, and Enter there stops or resumes it.
 At start the game checks GitHub for a new version and asks if you want to update. Before installing you can choose "What's new in this update", and after it the list of changes opens by itself. It is always in the main menu too: "What's new". Your saved game stays as it is. You can turn the check off in the settings.
 In a vehicle you hear a recorded navigator. Its volume and speed are in the settings, Control silences it
 Page Down and Page Up – next and previous object, with Control – category. Inside a building the scanner reads only what is in it, outside only what is outside
+Scanner, Contracts category: what to do step by step in the contract you have taken. Page Down is the next step, Shift Home takes you to it
 Sound beacon: once you pick a job under J, a signal comes from the direction of the path to your target. It speeds up as you get close, and a second, clear tone means the target is straight ahead, so walk forward. Delete turns it on or off
 Home – turn towards the path to your target and switch on the beacon, Shift Home – walk or drive there by yourself, Alt Home – move there instantly
-T – time, C – time and weather, K – account and what you are carrying, M – supplies, L – where am I, X – what is in front of me, Tab – repeat
+O – map of the area: the arrows are north, south, west and east, with Control – to the next square with something different in it. Page Up and Page Down – larger and smaller squares, Space – detailed description, Home – back to yourself, Enter – guide me there, D – remember this place
+D – my places: save a place under your own name and come back to it. They have their own category in the scanner
+T – time, C – time and weather, K – account and what you are carrying, M – supplies, L – where am I, X – what is in front of me, U – repeat
+Tab – move to the next machine, Shift Tab – to the previous one, wherever they are. It skips a machine driven by a worker
+Shift T on foot, or Wait under Escape – wait half an hour, an hour or until something happens. The speed of the clock is changed in the settings
 Machine: R – engine, up arrow – throttle, down – brake and reverse, left and right – steering wheel, space – stop
 Machine: Q – hitch or unhitch an implement, Enter – load, refuel or unload where you are standing
 Machine: Y – steering mode: field guidance, automatic or manual driving
 Machine: N – navigation to the selected target: you drive, and the guide says "right", "straight ahead", "in 20 metres, left". X – repeats the route and the distance to the target. How much the guide says is in the settings. Shift Home – the machine drives itself
 Machine: G – drive into the field and work, press again to pause
+Machine: Shift with G – which side of the field to start from: the western or eastern edge, from the south or from the north. The game remembers it for each field
+Parking places: D in a machine or right next to it sets its permanent place, also for a plough or a trailer. The scanner has them in a separate category
 Field guidance: you hear the rustle of soil on the side where the furrow is, so steer towards it. At the headland Enter turns around. Up and down arrows change the speed
 Manual driving: V – lower or raise the implement, digits 1 to 9 – cruise control, 0 turns it off, Shift with T – hold the current speed. Signal on the left – left arrow, on the right – right arrow, a quiet knock – on line
 Machine: X – distance from the furrow and to the headland, K – state of the machine
@@ -30,15 +38,24 @@ Bends: the faster you go, the wider the arc. Slow down before a bend. With a ful
 Fuel: drive the machine up to the tank, Enter. If you run out in the field, buy a canister from Halina, fill it at the tank and carry it to the machine. You can take the canister into the cab. The chainsaw is also refuelled at the tank
 Oil and bigger repairs: drive up to the workshop, turn off the engine, Enter. Implements can also be serviced in the yard. In the field you can only change the belt
 Scanner, Stores category: silo, fuel tank, hay, straw, feed, ramp, milk cooler, silage, manure and slurry
+The scanner also has the categories People, Meadows, Orchard and greenhouse, Processing plants, and Roads and crossings. It skips empty ones
+Football on Antek's pitch: the left, right and up arrows are the sides. Dodge away from a defender's footsteps; to shoot, hold an arrow and let go when the tone is high. Escape ends the game
 Mud: when the machine gets stuck, V raises the implement, then alternate the up and down arrows. Staszek can help too, P
 Pressure washer in the yard: drive the machine up, stop, Enter. Up arrow – water, left and right – next side of the machine, Enter finishes
 Milk: at the milk cooler in the cowshed, Enter – fill a bucket or keep some milk for yourself. Marek from the dairy comes at seven and stands by the tanker for a while
 Butter, the churn in the house: alternate the up and down arrows, Enter takes the butter out
 Cheese, the kettle in the house: hold the up arrow until the signal, Enter – rennet, then alternate left and right, slowly. Space – temperature
 The shops are along the road. Outside the gate Halina's shop is to the right. To the left, in order: the market, Wacek with the animals, the sawmill, the grain buyer and Bożena's machinery yard. Buying on the spot is five percent cheaper, the phone orders with delivery
+A second village, Olszyna, lies on the same main road to the east, past Rysiek's workshop. It has Gustaw's forge, Feliks's mill, an animal clinic, a bank and Grażyna's farm, with eleven large fields and meadows around it
+Both villages grow at the same time. Over time eight new families build houses in Olszyna, and Grażyna calls about every building site and every arrival
+The mill buys wheat, rye, barley and oats, usually for more than the grain buyer, but its silo takes forty tonnes a month. Weighing works the same way: onto the scale, to the pit, and back onto the scale empty. Enter on the scale also lets you swap up to a tonne of wheat or rye for flour; the sacks travel on the empty trailer and you unload them at the ramp by the barn
+The forge repairs the implement hitched to your tractor, for less than Rysiek's workshop. Only Rysiek works on engines
 Shopkeepers and neighbours see you from a few metres away: they come up, greet you, chat and say goodbye. Enter – shopping, with "Chat" at the end of the list
 Where to buy what: phone P, "Where to buy and sell things", Enter guides you there. The scanner has a "Shops and the grain buyer" category
 Bożena's yard: choose in the menu between collecting the machine yourself and delivery. The machine you bought stands in the yard, get in and drive it home
+Used machines at Bożena's are cheaper but may have a hidden fault. At the lot you can inspect them before buying, and if you find a fault the price goes down; over the phone you buy blind
+You can rent equipment from neighbours: phone P, Neighbours, or at their homes. Friends pay less, and smaller equipment can be paid for with a favour
+Rarer machines, a combine included, are rented out by the council: phone, Rent equipment by the day. The income goes to village projects. When the list under J says you are missing a machine, Enter shows who rents it out and for how much, or how to buy it
 Market: park the trailer at the ramp by the barn, Enter, pack your products for the market. Drive up to the market and press Enter. A handcart will take small amounts. Open from seven in the morning to three in the afternoon, except Sundays
 Stall: left and right – goods, Enter – hand over, down arrow – I don't have that, Space – repeat the request, Escape – finish. You can sell the rest wholesale
 Flour, the quern in the barn: right arrow, about twice a second. A steady knock – good, fast squeaks – too fast
@@ -56,6 +73,7 @@ Worker: Z in the cab by a field hands the work over, Z next to the machine takes
 With a car, a truck or a trailer outside Halina's shop you take your shopping straight away. Unload at the ramp by the barn
 Bales: the round baler leaves damp bales without wrap, wrap them with the bale wrapper within a day. The loader puts bales on a trailer standing by the field and scoops manure out of the buildings
 Trailer: Q hitches it, Enter at the silo loads, Enter on the weighbridge at the grain buyer sells
+You do not have to fill the whole trailer at the silo: "Load only some" lets you choose how many tonnes, and when the buyer has ordered something, "Load for the buyer's order" loads exactly what is needed. Any surplus can go back into the silo
 Pasture: Enter at the barn gate leads the herd out, it follows you with its bells ringing. Enter at the pasture gate lets it in
 Calving: when the cow groans, down arrow. Shearing: Halina sells the clippers, down arrow, wait until the clippers go quiet, then the next strip
 Orchard: the fruit rustles on the left, on the right or straight ahead, the left, right or up arrow picks it. Pruning: the down arrow cuts a dry branch, the one with a dull crack
@@ -71,6 +89,7 @@ Mucking out: Enter at the pitchfork in the building. Flies buzz where it is dirt
 Village: outside the gate to the right. Enter by the houses – chat, give a gift, ask for help. Neighbours also drop in on you and wait on the bench
 Festivals on the village square, on the second day of the month from noon to eight in the evening: a sleigh ride in February, a fair in June, the harvest festival in September, a Christmas market in December. You can practise the contests every day
 Hay: mower, a day of drying, rake, baler. Hay does not dry at night. Enter in the field loads bales when you drive up with a trailer. Unload at the ramp by the barn
+Straw after the harvest: bale it with your own baler, plough it in, or walk to the field, press Enter and sell it to Kuba off the field or have him bale it
 Control – silence the narrator and the speaking character, F5 – save, Escape – pause, F1 – keys
 
 CONVERSATIONS
@@ -87,6 +106,7 @@ Z on foot, away from machines: the list of people, who is working, where they ar
 Taking a machine back: on the list choose to go there and switch on the beacon. The worker stops and waits, press E next to the machine.
 At the end of the list you decide whether workers buy fuel, seed, fertiliser and parts themselves.
 Workers are available at any time. In the settings you can turn on working hours: seven in the morning to three in the afternoon, with overtime and days off.
+“Daily plan, working hours and time off” on the same list: for each person you set working hours, regular days off, a holiday and jobs that start at a chosen hour. Animal chores, garden, workshop, shop and forest repeat every day, and a job with a machine is done once. For a holiday the machine goes back to the yard by itself.
 
 FIELDS AND CONTRACTS
 Control and Page Down change the scanner category. When you hear "Fields", choose a field with Page Down or Page Up. Shift Home leads to the target.
@@ -129,6 +149,7 @@ Once the railway ramp is repaired you can order a wagon there. It holds twenty-f
 
 VILLAGE PROJECTS
 Danuta, the village head, runs them: talk to her or call her, phone, Village projects. You can choose the ramp repair, paving the field roads, the jetty, the playground and the fire station repair, one project at a time.
+In Olszyna Grażyna runs them: a second silo at the mill, a bus stop, a new room at the animal clinic and a community hall. Both villages can build at the same time
 Buy the materials at Zenek's builders' yard and bring them in a trailer, or pay for delivery. The neighbours add something and do some work every day. You can help with your own hands, just like on your own building site. At the end the council pays back half of the costs.
 
 FISHING
@@ -139,6 +160,7 @@ KEEPSAKES, STATISTICS AND SAVES
 Twenty old keepsakes lie around the area. When you walk, you hear a soft chime in the grass, more frequent as you get closer. Enter picks it up. Genowefa collects them for the memory room and gives rewards for five, ten, fifteen and twenty.
 Farm statistics are in the pause menu, under Escape.
 You can run three farms. A new farm asks where to save it. In the main menu Load another save shows them all, each with its earlier save too.
+Your own machines: under "Your own machines from files" in the main menu you can create a file for a new machine, open the folder, check for errors and turn each one on or off. The full guide is in MACHINES.txt next to the game.
 
 THINGS YOU WAIT FOR
 Loans and land: the next working day. The land becomes yours at the notary's at ten in the morning.
