@@ -3,7 +3,7 @@
 Steering a tractor along the furrow by ear, the sound beacon and the hoofbeats: from the game Puerto Bravo, version 1.8.4, Copyright (c) 2026 Héctor J. Benítez Corredera (hxebolax), MIT licence.
 Screen reader connection: the nvdaControllerClient.dll library, NV Access, GNU LGPL 2.1 licence (https://github.com/nvaccess/nvda).
 Pig, sheep, goat and horse voices and the bell: our own synthesis.
-Spatial audio: Steam Audio, Valve, Apache 2.0 licence. Polish character voices: OmniVoice. Polish menu narrator (Karolina) and navigator (Paweł): Phonon 40M, Gradium (https://huggingface.co/gradium/phonon-40m-pl), model under the CC BY-NC 4.0 licence (non-commercial use only), recordings trimmed and levelled. English voices of the characters, the narrator and the navigator: Phonon 40M multilingual, Gradium (https://huggingface.co/gradium/phonon-40m-multilingual), model under the CC BY-NC 4.0 licence, voices from the catalogue https://huggingface.co/gradium/phonon-voices under the Apache 2.0 licence, recordings trimmed and levelled. Music: ACE-Step 1.5, MIT licence.
+Spatial audio: Steam Audio, Valve, Apache 2.0 licence. Polish character voices: OmniVoice. Polish menu narrator (Karolina) and navigator (Paweł): Phonon 40M, Gradium (https://huggingface.co/gradium/phonon-40m-pl), model under the CC BY-NC 4.0 licence (non-commercial use only), recordings trimmed and levelled. English voices of the characters, the narrator and the navigator: Phonon 40M multilingual, Gradium (https://huggingface.co/gradium/phonon-40m-multilingual), model under the CC BY-NC 4.0 licence, voices from the catalogue https://huggingface.co/gradium/phonon-voices under the Apache 2.0 licence, recordings trimmed and levelled. Russian voices of the characters, the narrator and the navigator: Silero TTS, v5_6_ru model, Silero Team (https://github.com/snakers4/silero-models), Creative Commons CC BY-NC-SA 4.0 licence (https://creativecommons.org/licenses/by-nc-sa/4.0/), pitch and pace changed for each character; the recordings in the glosy_ru, lektor_ru and nawigator_ru folders are shared under the same licence, for non-commercial use only. First version of the Russian translation: sfg858. Music: ACE-Step 1.5, MIT licence.
 
 Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Old Heavy Parchment.wav, Dredile: https://freesound.org/people/Dredile/sounds/112579/
@@ -17,15 +17,19 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   recording by felix.blume: https://freesound.org/people/felix.blume/sounds/158746/
   Water pouring: https://freesound.org/people/elliott.klein/sounds/162759/
   Crack of branch 3.wav, deleted_user_2104797: https://freesound.org/people/deleted_user_2104797/sounds/164472/
+  corn popper with accents, jasonjantzen: https://freesound.org/people/jasonjantzen/sounds/169089/
+  Phews.wav, esperar: https://freesound.org/people/esperar/sounds/171943/
   recording by cognito%20perceptu: https://freesound.org/people/cognito%20perceptu/sounds/174237/
   recording by altfuture: https://freesound.org/people/altfuture/sounds/174629/
   Truck Engine Idle Loops.flac: https://freesound.org/people/qubodup/sounds/187564/
   Cow Bell.wav, dnewtonjr: https://freesound.org/people/dnewtonjr/sounds/189785/
   recording by Phil25: https://freesound.org/people/Phil25/sounds/208103/
   recording by Phil25: https://freesound.org/people/Phil25/sounds/208104/
+  Schnellläuferpresse 03.WAV, mark646: https://freesound.org/people/mark646/sounds/209217/
   small clock in room: https://freesound.org/people/Yuval/sounds/211192/
   The Big Squeak (3) Wooden Crate, Fantozzi: https://freesound.org/people/Fantozzi/sounds/214871/
   peridactyloptrix: https://freesound.org/people/peridactyloptrix/sounds/218163/
+  Woman, female, inhale, exhale, sigh, breathing.wav, SpliceSound: https://freesound.org/people/SpliceSound/sounds/218311/
   20149317_horse-being-brushed-while-shes-eating_ore-e-refineries_cool1_48000-16bit-mono_xxx_e-1-a_hevoslinja_aud.wav, ldezem: https://freesound.org/people/ldezem/sounds/223358/
   6polnic: https://freesound.org/people/6polnic/sounds/231438/
   Polish hen cackling.wav: https://freesound.org/people/tom_woysky/sounds/232495/
@@ -60,9 +64,11 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Henhouse in Sarthe region, France, july 2016., souchav: https://freesound.org/people/souchav/sounds/371452/
   bajko: https://freesound.org/people/bajko/sounds/378059/
   Quad Bike_ATV Engine.wav: https://freesound.org/people/Alex_hears_things/sounds/379915/
+  Thickness Planer - Sound Devices 702 - Senn K6.WAV, lunchmoney: https://freesound.org/people/lunchmoney/sounds/380212/
   recording by axiologus: https://freesound.org/people/axiologus/sounds/380828/
   sfx_amb_forest_spring_afternoon-01.wav, bajko: https://freesound.org/people/bajko/sounds/385280/
   Fly.wav, BeeProductive: https://freesound.org/people/BeeProductive/sounds/395593/
+  Machine in a factory (loopable), Dominik_W: https://freesound.org/people/Dominik_W/sounds/398676/
   Door Open Close Heavy Wooden Medium Creak: https://freesound.org/people/LampEight/sounds/402464/
   SUV_DIRT ROAD_POV.WAV, peqdavid5: https://freesound.org/people/peqdavid5/sounds/403669/
   Radio-Brain: https://freesound.org/people/Radio-Brain/sounds/403915/
@@ -77,6 +83,7 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Nesting Rooks: https://freesound.org/people/mike_stranks/sounds/434847/
   FORD LTL 9000_engine start and idle.wav: https://freesound.org/people/YellowJacketStudios/sounds/435656/
   recording by craigsmith: https://freesound.org/people/craigsmith/sounds/437110/
+  G17-04-Cannery Factory.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/438150/
   MB trac 1400 turbo running idle: https://freesound.org/people/jmagiera/sounds/440508/
   water_running_pipe_loop.wav: https://freesound.org/people/eardeer/sounds/443868/
   Kitchen sink turning on.wav, MootMcnoodles: https://freesound.org/people/MootMcnoodles/sounds/444395/
@@ -85,9 +92,11 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   truck pickup door open close: https://freesound.org/people/kyles/sounds/450225/
   log wood branch drop in snow various and pick up.wav, kyles: https://freesound.org/people/kyles/sounds/452114/
   branch breaking forest twig snap crunch.wav, kyles: https://freesound.org/people/kyles/sounds/452570/
+  sprinkler agricultural water spray6 wet by kyles: https://freesound.org/people/kyles/sounds/453563/
   Pan frying fish, bolkmar: https://freesound.org/people/bolkmar/sounds/472882/
   Horse harness_1(metal, cling, jingle).WAV, o_ciz: https://freesound.org/people/o_ciz/sounds/475481/
   Vintage cash register.m4a: https://freesound.org/people/Tompalompa/sounds/475915/
+  sewing machine.wav, Astounded: https://freesound.org/people/Astounded/sounds/477836/
   craigsmith: https://freesound.org/people/craigsmith/sounds/481666/
   R12-63-Sitting Down on Horse Saddle.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/481831/
   tractordoor.WAV: https://freesound.org/people/stomachache/sounds/48251/
@@ -113,6 +122,7 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Storks in Poland - Nest near traffic.wav: https://freesound.org/people/tom_woysky/sounds/528803/
   Wrench Clanking, magnuswaker: https://freesound.org/people/magnuswaker/sounds/530074/
   recording by Nox_Sound: https://freesound.org/people/Nox_Sound/sounds/530589/
+  Table saw #1, leo153: https://freesound.org/people/leo153/sounds/535626/
   Chickens in the coop, morning: https://freesound.org/people/fthgurdy/sounds/536693/
   C-V: https://freesound.org/people/C-V/sounds/538821/
   tractor door open close.wav: https://freesound.org/people/rsellick/sounds/545550/
@@ -140,6 +150,10 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Kalomina: https://freesound.org/people/Kalomina/sounds/611469/
   recording by Nox_Sound: https://freesound.org/people/Nox_Sound/sounds/613849/
   magnuswaker: https://freesound.org/people/magnuswaker/sounds/614064/
+  football kick, Luisa_Sanchez: https://freesound.org/people/Luisa_Sanchez/sounds/816823/
+  ball touches, padpad: https://freesound.org/people/padpad/sounds/515908/
+  ball in the net, Bruna32U: https://freesound.org/people/Bruna32U/sounds/503079/
+  whistle, Rosa-Orenes256: https://freesound.org/people/Rosa-Orenes256/sounds/538422/
   Erbsland-Music: https://freesound.org/people/Erbsland-Music/sounds/623368/
   Easter Egg Basket Shuffling, el_boss: https://freesound.org/people/el_boss/sounds/628628/
   recording by greatsoundstube: https://freesound.org/people/greatsoundstube/sounds/628846/
@@ -150,7 +164,10 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   tractor idle engine motor close1.flac: https://freesound.org/people/kyles/sounds/637883/
   tractor start drive throaty slow speed stop shut off drag: https://freesound.org/people/kyles/sounds/637893/
   swallows in a barn: https://freesound.org/people/bruno.auzet/sounds/640200/
+  Industrial Pump Chain, Globofonia: https://freesound.org/people/Globofonia/sounds/641037/
+  Industrial Pump, Globofonia: https://freesound.org/people/Globofonia/sounds/641038/
   metal-bucket.wav: https://freesound.org/people/CaptainYulef/sounds/641245/
+  Paint mixer machine, pedrgloria: https://freesound.org/people/pedrgloria/sounds/645117/
   recording by kevinvqz: https://freesound.org/people/kevinvqz/sounds/649382/
   Digging in wet course sand (raw file): https://freesound.org/people/f3bbbo/sounds/651294/
   LagMusics: https://freesound.org/people/LagMusics/sounds/654167/
@@ -159,14 +176,25 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   rain on greenhouse.wav: https://freesound.org/people/bruno.auzet/sounds/660701/
   Combine Harvester working in a field.wav: https://freesound.org/people/sertuser/sounds/661908/
   recording by Bidone: https://freesound.org/people/Bidone/sounds/66762/
+  Chips frying in a deep fat fryer.wav, nicandali: https://freesound.org/people/nicandali/sounds/667767/
   a cow is eating hay.wav: https://freesound.org/people/bruno.auzet/sounds/670306/
   S07-20 car stuck in mud; medium distance engine revs; wheels spin.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/675266/
   S21-20 Blizzard wind cold.wav: https://freesound.org/people/craigsmith/sounds/675701/
   wooden log drop, ventousawins: https://freesound.org/people/ventousawins/sounds/681416/
+  Labored Male Breathing.wav, B.Harkins: https://freesound.org/people/B.Harkins/sounds/683653/
   SFX Electric ACtuator Under Load 1.mp3, mpuffenbarger: https://freesound.org/people/mpuffenbarger/sounds/683806/
   220802_011 Radawka field Night Crickets Owl Dogs Frogs.wav: https://freesound.org/people/MaciekKubera/sounds/687446/
   apple falling.wav, bruno.auzet: https://freesound.org/people/bruno.auzet/sounds/706431/
   Shovel in dirt (calm).wav: https://freesound.org/people/LiezelDippenaar/sounds/707536/
+  Electric lawn mower.wav: https://freesound.org/people/tosha73/sounds/528550/
+  diaphragm_pump-2in.wav: https://freesound.org/people/Engineer_815/sounds/525112/
+  mowing with a scythe: https://freesound.org/people/blukotek/sounds/251660/
+  Dirt drag: https://freesound.org/people/C-V/sounds/813533/
+  heavy duty canvas bag dragged across dirt.wav: https://freesound.org/people/vckhaze/sounds/380699/
+  Digging a Hole and Shovelling Soil/Dirt: https://freesound.org/people/Ali_6868/sounds/384361/
+  Digging a Hole and Shovelling Soil/Dirt 2: https://freesound.org/people/Ali_6868/sounds/384362/
+  Dragging/digging at rocks and leaves: https://freesound.org/people/Wigglesworth/sounds/830148/
+  Digging Into Soft Soil with Small Trowell.wav: https://freesound.org/people/dhallcomposer/sounds/696531/
   gentle river flow, Garuda1982: https://freesound.org/people/Garuda1982/sounds/707576/
   tires_snow_ice_slow.wav, dunebuggy: https://freesound.org/people/dunebuggy/sounds/71099/
   Horse eating-drinking: https://freesound.org/people/KatieCunningham2025/sounds/714831/
@@ -192,6 +220,7 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Shower on off, dannyah: https://freesound.org/people/dannyah/sounds/798245/
   Stump Grinder, wrinkledsack: https://freesound.org/people/wrinkledsack/sounds/811822/
   Nightingale: https://freesound.org/people/maucigo/sounds/816644/
+  beans boiling, MeanRaccoon: https://freesound.org/people/MeanRaccoon/sounds/816921/
   Tractor with trailer: https://freesound.org/people/Rahora/sounds/822396/
   Hydraulic Truck Brakes: https://freesound.org/people/Filmscore/sounds/823069/
   Bovines - Cattle; Loud Bellow from Hereford Bull, TheKingOfGeeks360: https://freesound.org/people/TheKingOfGeeks360/sounds/827111/
@@ -208,6 +237,21 @@ Recordings from Freesound.org, CC0 1.0 licence (public domain):
   Metal Faucet squeak, hkesslerAtstevens: https://freesound.org/people/hkesslerAtstevens/sounds/876087/
   Kitchen Room Tone, richwise: https://freesound.org/people/richwise/sounds/881436/
   AMBBird_Village Birdsong Early Spring Morning_Petruchio_F6: https://freesound.org/people/petruchio_ru/sounds/883238/
+  Woods_ambience_summer_UK_birds_light_wind_through_trees, nickmaysoundmusic: https://freesound.org/people/nickmaysoundmusic/sounds/523372/
+  Autumn wind grabbs the trees.wav, straget: https://freesound.org/people/straget/sounds/403764/
+  The creaking of pine trees in the wind, Walking.With.Microphones: https://freesound.org/people/Walking.With.Microphones/sounds/798280/
+  Tawny Owl Calling at Night – 02:30, Estonia, inspire153: https://freesound.org/people/inspire153/sounds/867131/
+  la vilaine summer meadow pm2, bruno.auzet: https://freesound.org/people/bruno.auzet/sounds/810416/
+  calves in the barn.wav, bruno.auzet: https://freesound.org/people/bruno.auzet/sounds/660694/
+  S15-16 Horse trots in stable; movement in background.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/675423/
+  Swine - Pig; Various Pig Grunts, Close Perspective, Take 2, TheKingOfGeeks360: https://freesound.org/people/TheKingOfGeeks360/sounds/811457/
+  chickens in coop.flac, kyles: https://freesound.org/people/kyles/sounds/362069/
+  wind, barn, wood movement at varying distance, creaks, hits, light howl, squeaks.wav, be_a_hero_not_a_patriot: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460502/
+  Walking over branches and dry leaves in the forest., felix.blume: https://freesound.org/people/felix.blume/sounds/413909/
+  Walk in dry leaves in the forest.wav, devy32: https://freesound.org/people/devy32/sounds/437455/
+  Walking through wet forest, NachtmahrTV: https://freesound.org/people/NachtmahrTV/sounds/553227/
+  Footsteps over water puddle., felix.blume: https://freesound.org/people/felix.blume/sounds/413933/
+  R23-49-Horse Breathing.wav, craigsmith: https://freesound.org/people/craigsmith/sounds/479792/
   krowa_1: https://freesound.org/people/spurioustransients/sounds/513565/
   krowa_2: https://freesound.org/people/calebmills99/sounds/867553/
   kogut_1: https://freesound.org/people/BenjaminNelan/sounds/435508/
@@ -266,6 +310,7 @@ Recordings from BigSoundBank.com, Joseph Sardin, CC0 1.0 licence:
   Train horn #2, Joseph Sardin: https://bigsoundbank.com/sound-2846.html
   Train horn #3, Joseph Sardin: https://bigsoundbank.com/sound-2847.html
   Cows in a stable, Joseph Sardin: https://bigsoundbank.com/sound-3221.html
+  Breath of a horse #2, Joseph Sardin: https://bigsoundbank.com/breath-of-a-horse-2-s0286.html
 
 Recordings from Freesound.org under the Creative Commons Attribution licence (CC BY), https://creativecommons.org/licenses/by/4.0/ (or 3.0, as noted by the recording). The recordings have been trimmed and filtered:
   sowing machine gritty loop.wav, Anton: https://freesound.org/people/Anton/sounds/13764/, licence CC BY 4.0
@@ -275,6 +320,8 @@ Recordings from Freesound.org under the Creative Commons Attribution licence (CC
   Kirves, halonhakkuu / Axe, woodcutting, YleArkisto: https://freesound.org/people/YleArkisto/sounds/250309/, licence CC BY 4.0
   Leikkuupuimuri / A harvester at work, YleArkisto: https://freesound.org/people/YleArkisto/sounds/250315/, licence CC BY 4.0
   Vanha traktori kyntää pellolla / Old tractor ploughing on the field, Fordson Super Dexxta, a 1963 model, YleArkisto: https://freesound.org/people/YleArkisto/sounds/254211/, licence CC BY 4.0
+  Tractor abonando.wav, emilijoan: https://freesound.org/people/emilijoan/sounds/507849/, licence CC BY 4.0
+  Viikate, niitto / Scythe, a man reaping grass, YleArkisto: https://freesound.org/people/YleArkisto/sounds/254214/, licence CC BY 4.0
   car over frozen snow ice 005 141228_0475 MS.wav, klankbeeld: https://freesound.org/people/klankbeeld/sounds/262704/, licence CC BY 4.0
   greenhouse.wav, robin saville: https://freesound.org/people/robin%20saville/sounds/29512/, licence CC BY 3.0
   Hevonen syö heiniä / Horse eating hay in the stable, crunching, a close sound, interior, YleArkisto: https://freesound.org/people/YleArkisto/sounds/327933/, licence CC BY 4.0
@@ -287,3 +334,52 @@ Recordings from Freesound.org under the Creative Commons Attribution licence (CC
   room-tone stable young calves 236 PM 150909_0772, klankbeeld: https://freesound.org/people/klankbeeld/sounds/739405/, licence CC BY 4.0
   Tractor And Topper.wav, Benboncan: https://freesound.org/people/Benboncan/sounds/77310/, licence CC BY 4.0
   LETHRCreak_Leather Stretching Creak 01_KVV AUDIO_FREE, KVV_Audio: https://freesound.org/people/KVV_Audio/sounds/797919/, licence CC BY 4.0
+
+Real machines and the workshop, recordings under the Creative Commons Attribution licence (CC BY), https://creativecommons.org/licenses/by/3.0/ or https://creativecommons.org/licenses/by/4.0/, as noted by the recording. The recordings have been trimmed, levelled and filtered:
+  MS traktor zetor stary start odjezd.wav, ozvuk: https://freesound.org/people/ozvuk/sounds/621062/, licence CC BY 4.0
+  Blacksmith's anvil, Work With Sounds, La Fonderie: https://commons.wikimedia.org/wiki/File:WWS_Blacksmith8217sanvil.ogg, licence CC BY 4.0
+  Double-ended grinder, Work With Sounds, Werstas: https://commons.wikimedia.org/wiki/File:WWS_DoubleEndedGrinder.ogg, licence CC BY 4.0
+  IMA geared head drill press, Work With Sounds, Werstas: https://commons.wikimedia.org/wiki/File:WWS_IMAGearedHeadDrillPress.ogg, licence CC BY 4.0
+  John Deere tractor, Work With Sounds, Werstas: https://commons.wikimedia.org/wiki/File:WWS_JohnDeereTractor.ogg, licence CC BY 4.0
+  Ursus C 328, engine, Work With Sounds, Museum of Municipal Engineering: https://commons.wikimedia.org/wiki/File:WWS_TractorUrsusC328engine.ogg, licence CC BY 4.0
+  Ursus C 342, driving, Work With Sounds, Museum of Municipal Engineering: https://commons.wikimedia.org/wiki/File:WWS_TractorUrsusC342driving.ogg, licence CC BY 4.0
+  Ursus C 342, engine, Work With Sounds, Museum of Municipal Engineering: https://commons.wikimedia.org/wiki/File:WWS_TractorUrsusC342engine.ogg, licence CC BY 4.0
+  Zetor 7745 Orka Rabewerk Taube 4K (Engine Sound), SAMPOWIEM: https://www.youtube.com/watch?v=-_K00RyM46k, licence CC BY 3.0
+  Orka pod pszenżyto, Ursus C-360, Unia Grudziądz 3, rolnik2277: https://www.youtube.com/watch?v=0IdMPLwVYZ0, licence CC BY 3.0
+  Ploeger Self Propelled Bean Harvesters, tractor-rating: https://www.youtube.com/watch?v=470FUh7CpEI, licence CC BY 3.0
+  Gerste ernten, Barley harvest 2025, Claas Lexion, AgrarPhoto: https://www.youtube.com/watch?v=56Yff_7eTkU, licence CC BY 3.0
+  Dźwięki Silnika U-R-S-U-S C-385, AgroMat04: https://www.youtube.com/watch?v=67Vw4zNJRzY, licence CC BY 3.0
+  1990 Ursus C-330M Top Speed, POV Test Drive #1815, Joe Black: https://www.youtube.com/watch?v=b2rjmpEKZ7g, licence CC BY 3.0
+  2008 Finn B70T straw blower, Purple Wave: https://www.youtube.com/watch?v=ci6PuyvFAyE, licence CC BY 3.0
+  Farming in Essex, Power harrowing with John Deere 6150R & Lely power harrow, TheFarmer123: https://www.youtube.com/watch?v=E2zS_mueCYA, licence CC BY 3.0
+  Sugar beet Harvesting at Twilight, tractor-rating: https://www.youtube.com/watch?v=ePr25lRaeX4, licence CC BY 3.0
+  ENGINE SOUND ZETOR 8011, Bartek Agriculture: https://www.youtube.com/watch?v=FEdTtsVgoQU, licence CC BY 3.0
+  Żniwa New Holland TC 5070, Agro Stachu: https://www.youtube.com/watch?v=MmiW0jTm-5M, licence CC BY 3.0
+  CAB VIEW, Landini Rex 110F & Gregoire Model 60, AgroMutina: https://www.youtube.com/watch?v=nGc7LtEt5X0, licence CC BY 3.0
+  New Holland T6.130, Eccentric Baldan 24 Discs, TheBestMachines: https://www.youtube.com/watch?v=otBFOIdNELc, licence CC BY 3.0
+  ORKA 2020! URSUS C-385, KVERNELAND ZAGONOWY, MafiaGrabina: https://www.youtube.com/watch?v=S5KWyqrPf4Y, licence CC BY 3.0
+  My old MAN TGS engine sound, Island of Engineering: https://www.youtube.com/watch?v=TEVikPuF4vs, licence CC BY 3.0
+  Prasowanie słomy w kostki 2020, URSUS 902 & SIPMA Z-224, MafiaGrabina: https://www.youtube.com/watch?v=vuMvV2iJMAI, licence CC BY 3.0
+  Ryk Bizona, Żniwa 2024, Agro Stachu: https://www.youtube.com/watch?v=WkH-bysGrls, licence CC BY 3.0
+  New Holland T7.225 e Agro-Masz, Estirpatura Stoppie di Grano 2026, E. Production: https://www.youtube.com/watch?v=xhEKxjoAYHM, licence CC BY 3.0
+  Tedding Grass, Sound+Pov, John Deere 6110, Giel Sturris: https://www.youtube.com/watch?v=ZD8VEexFnIg, licence CC BY 3.0
+  Odpalanie Bizona po zimie i przygotowania, zwiastun żniw 2018, RYK Bizona, GAgro TV: https://www.youtube.com/watch?v=1fMGfNxZJS4, licence CC BY 3.0
+  Serce Ursusa C-360 po Kapitalnym Remoncie Ożyło/Pierwsze Odpalanie, RolnikowoPL: https://www.youtube.com/watch?v=AbKhx3899zk, licence CC BY 3.0
+  Odpalanie traktora na mrozie - URSUS C330, Red Mower: https://www.youtube.com/watch?v=hekEQsdO1mk, licence CC BY 3.0
+  [GOPRO] FENDT 930 TMS PURE SOUND - CARTING GRASS, Giel Sturris: https://www.youtube.com/watch?v=ob36jDd7KHw, licence CC BY 3.0
+  2012 New Holland T6.155 MFWD tractor for sale, no-reserve Internet auction June 28, 2017, Purple Wave: https://www.youtube.com/watch?v=XWOJtWg1Sp4, licence CC BY 3.0
+  2008 JCB 541-70 Agri Xtra telehandler for sale at auction, bidding closes October 31, 2018, Purple Wave: https://www.youtube.com/watch?v=Mca9E5e7OX0, licence CC BY 3.0
+  JCB 541-70 AgriPlus - Working with manure, GoPro/driver view, Spinar24HD: https://www.youtube.com/watch?v=XCopISdI-fk, licence CC BY 3.0
+  FARMVlog #26 Zetor 7711, Spinar24HD: https://www.youtube.com/watch?v=d5BKb6hBTXA, licence CC BY 3.0
+  New Holland T7.315AC & Amazone Hektor, GoPro/driver view, Spinar24HD: https://www.youtube.com/watch?v=ePPhZTjkHZI, licence CC BY 3.0
+  Wspólne nawozy z tatą 2K22, nowa kabina na Ursusie, Lukas...312: https://www.youtube.com/watch?v=3zVdqXWPMYE, licence CC BY 3.0
+  John Deere 8330 - pure SOUND, Spinar24HD: https://www.youtube.com/watch?v=JcjBihLKxSU, licence CC BY 3.0
+  POV ride in Luxury Mercedes Actros L - From Lommel to the Dutch border, Silesian Trucker: https://www.youtube.com/watch?v=iphc6yvvcZc, licence CC BY 3.0
+  John Deere S785i, GoPro/driver view, Spinar24HD: https://www.youtube.com/watch?v=wBHGiYIPqXo, licence CC BY 3.0
+  Peugeot 205 1.8 diesel idling after cold start, NaoPb kanaal: https://www.youtube.com/watch?v=1IJaa22T1Aw, licence CC BY 3.0
+  MAN TGS, AUTORUS: https://www.youtube.com/watch?v=Dkb3uE93vuU, licence CC BY 3.0
+  Powrót do bazy ;) N H TC5070 oraz TM 190, Agro Stachu: https://www.youtube.com/watch?v=qsH8kSRGfog, licence CC BY 3.0
+  2013 John Deere 6210R MFWD tractor for sale at auction, bidding closes October 9, 2019, Purple Wave: https://www.youtube.com/watch?v=Y628UyHoYHM, licence CC BY 3.0
+  2,00 Meter Triticale Mähen 2023 Fendt Vario 724 und Krone KRONE EasyCut 950 Ganzpflanzensilage IKT, Kurt Reiß Agrar Filmteam: https://www.youtube.com/watch?v=LBt8tR6IkDA, licence CC BY 3.0
+  Johnny Deere 6175 R Grimme SF 150 60 Kartoffelernte in Oststeiermark Einblick in den Betriebsablau, Kurt Reiß Agrar Filmteam: https://www.youtube.com/watch?v=LEADj5UndNU, licence CC BY 3.0
+  Miststreuen 2013, Steyr 8120 Turbo + Tebbe HS120, Sound Special, Landtechnik by Dom HD: https://www.youtube.com/watch?v=57eG0mBqxX4, licence CC BY 3.0
