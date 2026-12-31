@@ -2,24 +2,28 @@
 
 Farm Simulator is a free accessible farming game for Windows that you play entirely by ear. It works with the NVDA screen reader and has 3D audio, recorded voices and full keyboard control. You need no sight and no mouse.
 
-**Full English version:** every text, all the characters, the menu narrator and the navigator speak English. The game asks for the language the first time you start it. Polish is included too, and you can switch at any time in the settings.
+**Full English version:** every text, all the characters, the menu narrator and the navigator speak English. The game asks for the language the first time you start it. Polish and Russian are included too, and you can switch at any time in the settings.
 
 ## Download
 
 **[Download the latest version](https://github.com/MichalBrajer123/FarmSimulator/releases/latest)**
 
-1. Download the `.zip` file from the release page.
+1. Download the `.zip` file from the release page. Ignore the `.pack` files: they hold the recorded voices, and the game downloads the ones for your language by itself.
 2. Unpack the whole package into one folder. Don't run the game from inside the zip.
 3. Run `FarmSimulator.exe` and choose your language with the arrow keys and Enter.
 
-Requirements: 64-bit Windows 10 or 11, about 1.5 GB of free space, and headphones, because you find your way by the direction of sounds. The NVDA screen reader is recommended: recorded voices read the menus, navigation and conversations, and NVDA reads the other messages.
+Requirements: 64-bit Windows 10 or 11, about 2 GB of free space, an internet connection the first time you start the game, and headphones, because you find your way by the direction of sounds. The NVDA screen reader is recommended: recorded voices read the menus, navigation and conversations, and NVDA reads the other messages.
 
 Windows may show a blue SmartScreen warning, because the game is not digitally signed.
 
 ## What you can do in the game
 
 - Work the fields: plough, sow, fertilise, spray and harvest around 20 different crops
-- Drive machines: tractors, a combine harvester, a loader, a car and a truck, with trailers and implements
+- Drive machines: tractors, combine harvesters, a loader, a car and a truck, with trailers and implements
+- Buy new or used machines, rent them, or add your own from files
+- Live between two villages, Olszyna and your own, that grow over time, with neighbours who have their own daily lives and a bus between them
+- Play football by ear, put out fires with the volunteer fire brigade and join a sound quiz
+- Explore the area on a map you read with the arrow keys, and save your own places
 - Refuel, wash, repair and tow machines, and get them out of the mud
 - Keep cows, pigs, sheep, goats, horses, hens and bees
 - Milk, feed, clean up, take the herd to pasture, shear sheep and help with births
@@ -54,7 +58,7 @@ You can do everything yourself. Hiring workers is always optional.
 
 ## Getting started
 
-Open **Tutorial** in the main menu: 27 short lessons on a separate farm, in any order. They never touch your saved game.
+Open **Tutorial** in the main menu: 14 short lessons on what really takes practice, on a separate farm, in any order. They never touch your saved game.
 
 The most important keys:
 
